@@ -1,15 +1,14 @@
 <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjdzZ295dnllNzliZWthN2RucHRtaDh5cDM3M2kzZTNqOThiY3V1ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L1R1tvI9svkIWwpVYr/giphy.gif" width="1500">
 <h1 align="center">Hey<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35" >, I'm SREELAKSHMI ANILKUMAR</h1>
-<h3 align="center">MCA Student at College of Engineering, Trivandrum</h3>
-<h3 align="center">Machine Learning enthusiast</h3>
+<h3 align="center">Working as a Data Engineer</h3>
+<h3 align="center">Data Engineering enthusiast</h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sreelakshmi393&label=Profile%20views&color=0e75b6&style=flat" alt="sreelakshmi393" /> </p>
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sreelakshmi393" alt="sreelakshmi393" /></a> </p>
 
   <img width="100%" loading="lazy" src="https://github.com/SamirPaulb/SamirPaulb/blob/main/assets/rainbow-superthin.webp" />
   <img align="right" alt="Coding" width="250" height="250" src="https://octodex.github.com/images/daftpunktocat-thomas.gif">
-- 🌱 I’m currently learning **Machine learning and Data Science**
 
-- 💬 Ask me about **Machine Learning and Designing**
+- 💬 Ask or share me about **Data Engineering and Data Analytics**
 
 - 📫 How to reach me **sreelakshmianilkumar001@gmail.com**
 
